@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a7med-s2mir.github.io/devhub-jobs/sitemap.xml
