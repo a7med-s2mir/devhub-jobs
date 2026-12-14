@@ -28,6 +28,14 @@
 
   const CAT_LABEL = Object.fromEntries(CATS.map(c => [c.id, c.label]));
 
+  const SOURCE_NAME = {
+    remoteok: 'Remote OK',
+    remotive: 'Remotive',
+    jobicy: 'Jobicy',
+    himalayas: 'Himalayas',
+    arbeitnow: 'Arbeitnow'
+  };
+
   const state = { q: '', region: 'egypt', cat: 'all', sort: 'new', savedOnly: false, jobs: [], meta: null, saved: loadSaved() };
 
   const $ = sel => document.querySelector(sel);
@@ -130,7 +138,7 @@
       </div>
       <ul class="meta">${tags.join('')}</ul>
       <div class="card-foot">
-        <span class="source"><span class="source-dot"></span>${esc(job.sourceName)}</span>
+        <span class="source"><span class="source-dot"></span>${esc(SOURCE_NAME[job.source] || job.sourceName || '')}</span>
         <a class="apply" href="${esc(job.url)}" target="_blank" rel="noopener">التقديم <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
       </div>
     </article>`;
@@ -177,7 +185,9 @@
     const egypt = state.jobs.filter(j => regionMatch(j, 'egypt')).length;
     const fresh = state.jobs.filter(j => Date.now() - Date.parse(j.postedAt) < 3 * 864e5).length;
     const updated = state.meta && state.meta.generatedAt ? new Date(state.meta.generatedAt) : null;
-    const stamp = updated ? updated.toLocaleString('ar-EG', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+    const months = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+    const pad = n => String(n).padStart(2, '0');
+    const stamp = updated ? `${updated.getDate()} ${months[updated.getMonth()]}، ${pad(updated.getHours())}:${pad(updated.getMinutes())}` : '';
     el.stats.innerHTML = `
       <span class="stat"><b>${AR_NUM(total)}</b> وظيفة متاحة</span>
       <span class="stat"><b>${AR_NUM(egypt)}</b> تقدر تقدّم عليها من مصر</span>
