@@ -1,0 +1,52 @@
+name: تحديث الوظائف
+
+on:
+  schedule:
+    - cron: '0 */3 * * *'   # كل 3 ساعات
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'jobs.json'
+      - 'digest.md'
+      - 'job/**'
+      - 'sitemap.xml'
+      - 'robots.txt'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-jobs
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: توليد أيقونات التطبيق
+        run: node icons.mjs
+
+      - name: جمع الوظائف من المصادر
+        run: node fetch-jobs.mjs
+
+      - name: بناء صفحات الوظائف والـsitemap والملخص
+        run: node build.mjs
+
+      - name: حفظ التحديث في المستودع (Pages بينشر من الفرع)
+        run: |
+          git config user.name "devhub-jobs-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A jobs.json digest.md job sitemap.xml robots.txt about.html privacy.html contact.html index.html icon-192.png icon-512.png icon-maskable-512.png
+          if git diff --quiet --cached; then
+            echo "لا يوجد تغيير"
+          else
+            git commit -m "تحديث الوظائف $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
