@@ -93,25 +93,15 @@ function locLabel(list) {
 }
 
 /* region: which applicants can take this job */
-const MENA_RE = /(mena|middle[\s-]?east|egypt|مصر|uae|emirates|saudi|qatar|kuwait|bahrain|oman|jordan|lebanon|morocco|tunisia|algeria|libya|iraq|palestine|emea|africa|arab)/i;
-const WORLD_RE = /(worldwide|anywhere|global|fully remote|remote first|remote-first|international|all countries|no restriction|^remote$)/i;
-const OTHER_RE = /(usa|u\.s\.|united states|us only|us-based|canada|europe|european|\beu\b|\buk\b|united kingdom|germany|france|spain|portugal|poland|netherlands|india|latam|latin america|brazil|asia|apac|australia|japan|china|americas|north america|south america|singapore|philippines|nigeria|kenya|south africa|pakistan|bangladesh|vietnam|indonesia|turkey|israel)/i;
+const MENA_RE = /\b(?:mena|middle[\s-]?east|uae|emirates|saudi|qatar|kuwait|bahrain|oman|jordan|lebanon|morocco|tunisia|algeria|libya|iraq|palestine|emea|africa)\b/i;
+const WORLD_RE = /^(?:remote[ :–-]+)?(?:worldwide|anywhere|all countries|no location restrictions|remote \(worldwide\)|remote \(anywhere\))$/i;
+const EGYPT_RE = /(?:^|[,;/|])(\s*egypt\s*|\s*مصر\s*)(?=$|[,;/|])/i;
 
-function regionOf(locationText, restrictions) {
-  if (Array.isArray(restrictions)) {
-    if (restrictions.length === 0) return 'worldwide';
-    const joined = restrictions.join(' ');
-    if (/egypt/i.test(joined)) return 'egypt';
-    if (MENA_RE.test(joined)) return 'mena';
-    if (WORLD_RE.test(joined)) return 'worldwide';
-    return 'other';
-  }
+function regionOf(locationText) {
   const t = (locationText || '').trim();
-  if (!t) return 'worldwide';
-  if (/egypt/i.test(t)) return 'egypt';
-  if (MENA_RE.test(t)) return 'mena';
+  if (EGYPT_RE.test(t) || /^(?:cairo|alexandria|giza)\s*,\s*egypt$/i.test(t)) return 'egypt';
   if (WORLD_RE.test(t)) return 'worldwide';
-  if (OTHER_RE.test(t)) return 'other';
+  if (MENA_RE.test(t)) return 'mena';
   return 'other';
 }
 
@@ -150,8 +140,8 @@ async function fetchRemoteOK() {
     id: `remoteok:${j.id}`,
     title: j.position,
     company: j.company,
-    logo: j.company_logo || j.logo || '',
-    url: j.url || (j.slug ? `https://remoteok.com/remote-jobs/${j.slug}` : ''),
+    logo: '',
+    url: j.url,
     source: 'remoteok',
     remote: true,
     location: j.location || 'Remote',
@@ -181,23 +171,28 @@ async function fetchRemotive() {
   }));
 }
 
-const JOBICY_INDUSTRIES = [
-  'sales', 'marketing', 'finance-accounting', 'customer-support', 'hr', 'design',
-  'writing', 'admin', 'legal', 'healthcare', 'education', 'engineering', 'data-science'
-];
-
 async function fetchJobicy() {
-  const urls = [
-    'https://jobicy.com/api/v2/remote-jobs?count=100',
-    'https://jobicy.com/api/v2/remote-jobs?count=50&geo=anywhere',
-    ...JOBICY_INDUSTRIES.map(i => `https://jobicy.com/api/v2/remote-jobs?count=50&industry=${i}`)
-  ];
-  const rows = [];
-  for (const u of urls) {
-    try { const d = await getJSON(u); rows.push(...(d.jobs || [])); } catch (e) { console.warn('jobicy page:', e.message); }
+  const rows = new Map();
+  const url = new URL('https://jobicy.com/api/jobs?count=100');
+  for (const geo of ['', 'anywhere']) {
+    url.searchParams.delete('cursor');
+    if (geo) url.searchParams.set('geo', geo);
+    for (let page = 0; page < (geo ? 2 : 7); page++) {
+      const result = await getJSON(url);
+      if (!Array.isArray(result.jobs)) throw new Error('Invalid Jobicy feed');
+      for (const j of result.jobs) if (Number.isSafeInteger(j.id)) rows.set(j.id, j);
+      if (!result.nextCursor) break;
+      url.searchParams.set('cursor', result.nextCursor);
+    }
   }
-  const seen = new Set();
-  return rows.filter(j => j && j.id && !seen.has(j.id) && seen.add(j.id)).map(j => ({
+  const ids = [...rows.keys()];
+  const active = [];
+  for (let i = 0; i < ids.length; i += 100) {
+    const result = await getJSON(`https://jobicy.com/api/jobs/status?ids=${ids.slice(i, i+100).join(',')}`);
+    if (!Array.isArray(result.jobs)) throw new Error('Invalid Jobicy status response');
+    for (const j of result.jobs) if (j.status === 'active' && rows.has(j.id)) active.push(rows.get(j.id));
+  }
+  return active.map(j => ({
     id: `jobicy:${j.id}`,
     title: j.jobTitle,
     company: j.companyName,
@@ -205,8 +200,9 @@ async function fetchJobicy() {
     url: j.url,
     source: 'jobicy',
     remote: true,
-    location: j.jobGeo || 'Anywhere',
+    location: j.jobGeo || 'Unspecified',
     postedAt: toISO(j.pubDate),
+    expiry: toISO(j.expiryDate),
     salary: money(j.annualSalaryMin, j.annualSalaryMax, j.salaryCurrency === 'USD' || !j.salaryCurrency ? '$' : `${j.salaryCurrency} `, 'yr'),
     tags: [...(j.jobIndustry || []), ...(j.jobType || []), ...(j.jobLevel || [])],
     desc: strip(j.jobExcerpt || j.jobDescription).slice(0, 280)
@@ -270,16 +266,11 @@ async function fetchArbeitnow() {
 
 const FETCHERS = [
   ['remoteok', fetchRemoteOK],
-  ['remotive', fetchRemotive],
   ['jobicy', fetchJobicy],
-  ['himalayas', fetchHimalayas],
   ['arbeitnow', fetchArbeitnow]
 ];
 
 /* ---------------- main ---------------- */
-
-let previous = null;
-try { previous = JSON.parse(await readFile(OUT, 'utf8')); } catch {}
 
 const errors = [];
 const collected = [];
@@ -292,11 +283,11 @@ for (const [key, fn] of FETCHERS) {
   } catch (err) {
     console.warn(`✗ ${key}: ${err.message}`);
     errors.push(`${key}: ${err.message}`);
-    const old = (previous?.jobs || []).filter(j => j.source === key);
-    if (old.length) { console.log(`  ↺ ${key}: الاحتفاظ بـ ${old.length} وظيفة من آخر تحديث`); collected.push(...old); }
+
   }
 }
 
+if (!collected.length) throw new Error('No feed returned jobs; keep the previous publication and signal failure.');
 const now = Date.now();
 const cutoff = now - MAX_AGE_DAYS * 864e5;
 const seen = new Set();
@@ -304,10 +295,14 @@ const jobs = [];
 
 for (const raw of collected) {
   if (!raw || !raw.title || !raw.company || !raw.url) continue;
-  if (!/^https?:\/\//.test(raw.url)) continue;
+  let url;
+  try { url = new URL(raw.url); } catch { continue; }
+  if (url.protocol !== 'https:' || url.username || url.password) continue;
+  if (raw.source === 'remoteok' && (url.hostname.toLowerCase() !== 'remoteok.com' || !url.pathname.startsWith('/remote-jobs/'))) continue;
+  if (raw.source === 'jobicy' && (url.hostname !== 'jobicy.com' || !url.pathname.startsWith('/jobs/'))) continue;
   if (raw.expiry && Date.parse(raw.expiry) < now) continue;
-  const posted = raw.postedAt && Date.parse(raw.postedAt) ? raw.postedAt : new Date(now).toISOString();
-  if (Date.parse(posted) < cutoff) continue;
+  const posted = raw.postedAt;
+  if (!posted || !Number.isFinite(Date.parse(posted)) || Date.parse(posted) < cutoff) continue;
 
   const key = `${norm(raw.company)}|${norm(raw.title)}`;
   if (seen.has(key)) continue;
@@ -333,7 +328,12 @@ for (const raw of collected) {
 }
 
 jobs.sort((a, b) => Date.parse(b.postedAt) - Date.parse(a.postedAt));
-const capped = jobs.slice(0, MAX_JOBS);
+// Preserve explicitly Egypt/worldwide jobs before applying the page size cap.
+// The resulting display remains newest first.
+const egypt = jobs.filter(j => j.region === 'egypt' || j.region === 'worldwide').slice(0, 200);
+const preferredIds = new Set(egypt.map(j => j.id));
+const capped = [...egypt, ...jobs.filter(j => !preferredIds.has(j.id)).slice(0, MAX_JOBS - egypt.length)]
+  .sort((a, b) => Date.parse(b.postedAt) - Date.parse(a.postedAt));
 
 const counts = {};
 for (const j of capped) counts[j.source] = (counts[j.source] || 0) + 1;

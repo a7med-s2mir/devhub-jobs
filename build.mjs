@@ -40,7 +40,7 @@ function slugOf(job) {
   return base ? `${base}-${suffix}` : `job-${suffix}`;
 }
 
-const isEgypt = j => j.region === 'egypt' || j.region === 'mena' || j.region === 'worldwide';
+const isEgypt = j => j.region === 'egypt' || j.region === 'worldwide';
 const arDate = iso => {
   const d = new Date(iso);
   const months = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
@@ -54,21 +54,6 @@ function jobPage(job, slug) {
   const title = `${job.title} — ${job.company}`;
   const desc = `${job.title} في ${job.company} — ${job.location}، ${work}. المجال: ${cat}. تفاصيل الوظيفة ورابط التقديم الأصلي على ${src}.`;
   const url = `${SITE}/job/${slug}/`;
-
-  const ld = {
-    '@context': 'https://schema.org',
-    '@type': 'JobPosting',
-    title: job.title,
-    description: job.desc || desc,
-    datePosted: job.postedAt,
-    hiringOrganization: { '@type': 'Organization', name: job.company },
-    url,
-    directApply: false,
-    ...(job.remote === false
-      ? { jobLocation: { '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: job.location } } }
-      : { jobLocationType: 'TELECOMMUTE', applicantLocationRequirements: { '@type': 'Country', name: job.region === 'egypt' ? 'Egypt' : job.location } }),
-    ...(job.salary ? { estimatedSalary: { '@type': 'MonetaryAmount', currency: 'USD', value: { '@type': 'QuantitativeValue', value: job.salary, unitText: 'YEAR' } } } : {})
-  };
 
   return `<!doctype html>
 <html lang="ar" dir="rtl">
@@ -87,7 +72,6 @@ function jobPage(job, slug) {
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/devhub-jobs/icon-192.png" sizes="192x192">
 <link rel="stylesheet" href="/devhub-jobs/styles.css">
-<script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
 <body>
 <header class="site-header">
@@ -121,7 +105,7 @@ function jobPage(job, slug) {
     ${job.desc ? `<p style="color:var(--cream-2);font-size:14.5px;line-height:1.8">${esc(job.desc)}${job.desc.length >= 279 ? '…' : ''}</p>` : ''}
     <p style="color:var(--muted);font-size:13px">المصدر: ${esc(src)}. التقديم بيحصل على الإعلان الأصلي عند المصدر.</p>
     <div class="card-foot">
-      <span class="source"><span class="source-dot"></span>${esc(src)}</span>
+      <a class="source" href="${esc(job.url)}" target="_blank" rel="noopener"><span class="source-dot"></span>${esc(src)}</a>
       <a class="apply" href="${esc(job.url)}" target="_blank" rel="noopener">التقديم على الإعلان الأصلي ↗</a>
     </div>
   </article>
@@ -136,6 +120,9 @@ function jobPage(job, slug) {
 
 const data = JSON.parse(await readFile(resolve(ROOT, 'jobs.json'), 'utf8'));
 const jobs = data.jobs || [];
+if (jobs.some(j => !['remoteok', 'jobicy', 'arbeitnow'].includes(j.source))) {
+  throw new Error('Source compliance check failed; regenerate jobs.json with the approved sources.');
+}
 
 await rm(resolve(ROOT, 'job'), { recursive: true, force: true });
 await mkdir(DIST, { recursive: true });
@@ -155,7 +142,6 @@ try {
 } catch (e) { console.warn('footer patch skipped', e.message); }
 
 let pages = 0;
-const urls = [];
 const CHUNK = 60;
 for (let i = 0; i < jobs.length; i += CHUNK) {
   await Promise.all(jobs.slice(i, i + CHUNK).map(async job => {
@@ -163,15 +149,17 @@ for (let i = 0; i < jobs.length; i += CHUNK) {
     const dir = resolve(DIST, 'job', slug);
     await mkdir(dir, { recursive: true });
     await writeFile(resolve(dir, 'index.html'), jobPage(job, slug), 'utf8');
-    urls.push({ loc: `${SITE}/job/${slug}/`, lastmod: job.postedAt });
   }));
   pages += Math.min(CHUNK, jobs.length - i);
 }
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>${SITE}/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
-${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${(u.lastmod || '').slice(0, 10)}</lastmod><priority>0.7</priority></url>`).join('\n')}
+  <url><loc>${SITE}/</loc></url>
+  <url><loc>${SITE}/about.html</loc></url>
+  <url><loc>${SITE}/privacy.html</loc></url>
+  <url><loc>${SITE}/contact.html</loc></url>
+${jobs.map(j => `  <url><loc>${SITE}/job/${slugOf(j)}/</loc></url>`).join('\n')}
 </urlset>`;
 await writeFile(resolve(DIST, 'sitemap.xml'), sitemap, 'utf8');
 
@@ -192,12 +180,12 @@ function simplePage({ slug, title, desc, body }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} — ${SITE_NAME}</title>
 <meta name="description" content="${esc(desc)}">
-<link rel="canonical" href="${SITE}/devhub-jobs/${slug}">
+<link rel="canonical" href="${SITE}/${slug}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${SITE_NAME}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
-<meta property="og:url" content="${SITE}/devhub-jobs/${slug}">
+<meta property="og:url" content="${SITE}/${slug}">
 <meta property="og:image" content="${SITE}/icon-512.png">
 <link rel="icon" href="/devhub-jobs/icon-192.png" sizes="192x192">
 <link rel="stylesheet" href="/devhub-jobs/styles.css">
@@ -229,7 +217,7 @@ const PAGES = [
     desc: 'DevHub وظائف: صفحة عربية بتجمع إعلانات الوظائف من مصادر موثوقة وتودّي الزائر للإعلان الأصلي للتقديم.',
     body: `<p>${SITE_NAME} صفحة تجميع وظائف بالعربي، بيعملها ويشرف عليها <strong>المهندس أحمد سمير</strong>، مطوّر ويب ومدرّب برمجة.</p>
       <p>إحنا مش شركة توظيف، ومش بنستقبل سير ذاتية، ومش بناخد فلوس من الباحثين عن عمل. دورنا إننا نلمّ إعلانات الوظائف المنشورة على منصات موثوقة، نعرضها بشكل منظّم بالعربي مع فلترة بالمكان والمجال ونوع العمل، وكل إعلان بيرجّع لصاحبه الأصلي.</p>
-      <p><strong>المصادر:</strong> Remote OK، Remotive، Jobicy، Himalayas، Arbeitnow. كل مصدر ليه شروطه في إعادة النشر، وبنلتزم بيها: ذكر المصدر، لينك مباشر للإعلان، وحذف الوظائف المنتهية.</p>
+      <p><strong>المصادر:</strong> Remote OK وJobicy وArbeitnow. كل مصدر ليه شروطه في إعادة النشر، وبنلتزم بيها: ذكر المصدر، لينك مباشر للإعلان، وحذف الوظائف المنتهية.</p>
       <p><strong>إيه اللي مش بنعمله:</strong> مش بنسحب بيانات من مواقع بتمنع ده في شروطها، ومش بنعدّل في نص الإعلان، ومش بننسب لنفسنا وظائف مش بتاعتنا.</p>
       <p>لو عندك وظيفة عايز تنشرها أو لقيت إعلان مش مناسب، كلّمنا من <a href="/devhub-jobs/contact.html" style="color:var(--gold)">صفحة التواصل</a>.</p>`
   },
@@ -297,26 +285,26 @@ try {
 
 /* ---------------- digest ---------------- */
 
-const egyptNew = jobs.filter(isEgypt).slice(0, 12);
+const egyptNew = jobs.filter(j => j.source === 'jobicy' && isEgypt(j)).slice(0, 12);
 const today = arDate(new Date().toISOString());
 const digest = `# ملخّص وظائف DevHub — ${today}
 
-> جاهز للنشر على صفحة فيسبوك أو قناة تليجرام. كل وظيفة برابطها الأصلي.
+> جاهز للنشر على صفحة فيسبوك أو قناة تليجرام. الوظائف دي من Jobicy، وكل واحدة معاها رابط الإعلان على Jobicy. اتأكد من الشروط على الإعلان قبل التقديم.
 
 ## أحدث ${egyptNew.length} وظيفة متاحة من مصر
 
 ${egyptNew.map((j, i) => `${i + 1}. **${j.title}** — ${j.company}
    ${j.location} · ${j.remote === false ? 'في الموقع' : 'عن بُعد'} · ${CAT_LABEL[j.cat] || 'وظائف'}
-   ${j.url}`).join('\n\n')}
+   المصدر: Jobicy · ${j.url}`).join('\n\n')}
 
 ---
 
 **نص جاهز للبوست:**
 شغل جديد النهاردة 👇
-${egyptNew.slice(0, 6).map(j => `• ${j.title} — ${j.company} (${j.remote === false ? 'في الموقع' : 'ريمونت'})`).join('\n')}
+${egyptNew.slice(0, 6).map(j => `• ${j.title} — ${j.company} (${j.remote === false ? 'في الموقع' : 'ريموت'}) · Jobicy\n${j.url}`).join('\n')}
 
 كل الوظائف متاحة من مصر وغيرها على الموقع: ${SITE}/
 `;
 await writeFile(resolve(ROOT, 'digest.md'), digest, 'utf8');
 
-console.log(`✓ ${pages} صفحة وظيفة، sitemap (${urls.length + 1} رابط)، robots.txt، digest.md (${egyptNew.length} وظيفة)`);
+console.log(`✓ ${pages} صفحة وظيفة، sitemap (${pages + 4} رابط)، robots.txt، digest.md (${egyptNew.length} وظيفة)`);

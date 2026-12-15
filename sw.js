@@ -1,5 +1,5 @@
 /* DevHub Jobs — service worker */
-const VERSION = 'devhub-jobs-v1';
+const VERSION = 'devhub-jobs-v2';
 const SHELL = [
   './',
   'index.html',
@@ -21,7 +21,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())
+    caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('devhub-jobs-') && k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())
   );
 });
 
@@ -29,14 +29,17 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin) return;
+  if (url.origin !== location.origin || !url.href.startsWith(self.registration.scope)) return;
+  if (url.pathname.startsWith(new URL('job/', self.registration.scope).pathname)) return;
 
   // بيانات الوظائف: الشبكة أولًا، ولو فشلت نستخدم آخر نسخة محفوظة
   if (url.pathname.endsWith('jobs.json')) {
     e.respondWith(
       fetch(req).then(res => {
-        const copy = res.clone();
-        caches.open(VERSION).then(c => c.put('jobs.json', copy));
+        if (res.ok) {
+          const copy = res.clone();
+          e.waitUntil(caches.open(VERSION).then(c => c.put('jobs.json', copy)));
+        }
         return res;
       }).catch(() => caches.match('jobs.json').then(r => r || new Response('{"jobs":[]}', { headers: { 'Content-Type': 'application/json' } })))
     );
