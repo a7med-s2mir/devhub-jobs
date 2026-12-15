@@ -104,7 +104,7 @@
 
   const regionMatch = (job, region) => {
     if (region === 'all') return true;
-    if (region === 'egypt') return job.region === 'egypt' || job.region === 'mena' || job.region === 'worldwide';
+    if (region === 'egypt') return job.region === 'egypt' || job.region === 'worldwide';
     if (region === 'mena') return job.region === 'mena' || job.region === 'egypt';
     return job.region === region;
   };
@@ -159,9 +159,7 @@
   function cardHTML(job) {
     const saved = state.saved.has(job.id);
     const initial = esc((job.company || '?').trim().charAt(0).toUpperCase());
-    const logo = job.logo
-      ? `<img src="${esc(job.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createTextNode('${initial}'))">`
-      : initial;
+    const logo = initial;
     const tags = [];
     if (job.location) tags.push(`<li class="tag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>${esc(job.location)}</li>`);
     tags.push(job.remote === false
@@ -184,7 +182,7 @@
       </div>
       <ul class="meta">${tags.join('')}</ul>
       <div class="card-foot">
-        <span class="source"><span class="source-dot"></span>${esc(SOURCE_NAME[job.source] || job.sourceName || '')}</span>
+        <a class="source" href="${esc(job.url)}" target="_blank" rel="noopener"><span class="source-dot"></span>${esc(SOURCE_NAME[job.source] || job.sourceName || '')}</a>
         <a class="apply" href="${esc(job.url)}" target="_blank" rel="noopener">التقديم <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
       </div>
     </article>`;
@@ -237,10 +235,12 @@
     const stamp = updated ? `${updated.getDate()} ${months[updated.getMonth()]}، ${pad(updated.getHours())}:${pad(updated.getMinutes())}` : '';
     el.stats.innerHTML = `
       <span class="stat"><b>${AR_NUM(total)}</b> وظيفة متاحة</span>
-      <span class="stat"><b>${AR_NUM(egypt)}</b> تقدر تقدّم عليها من مصر</span>
+      <span class="stat"><b>${AR_NUM(egypt)}</b> معلنة لمصر أو عالميًا</span>
       <span class="stat"><b>${AR_NUM(onsite)}</b> في الموقع</span>
       <span class="stat"><b>${AR_NUM(fresh)}</b> جديدة آخر 3 أيام</span>
-      ${stamp ? `<span class="stat">آخر تحديث: <b>${esc(stamp)}</b></span>` : ''}`;
+      ${stamp ? `<span class="stat">آخر تحديث: <b>${esc(stamp)}</b></span>` : ''}
+      ${updated && Date.now() - updated.getTime() > 4 * 3600000 ? '<span class="stat">التحديث متأخر. اتأكد من الإعلان عند المصدر.</span>' : ''}
+      ${state.meta?.errors?.length ? '<span class="stat">بعض المصادر ما اتحدّثتش.</span>' : ''}`;
   }
 
   function renderSources() {
