@@ -1,66 +1,72 @@
-# ملخّص وظائف DevHub — 14 ديسمبر 2026
+# ملخّص وظائف DevHub — 15 ديسمبر 2026
 
-> جاهز للنشر على صفحة فيسبوك أو قناة تليجرام. كل وظيفة برابطها الأصلي.
+> جاهز للنشر على صفحة فيسبوك أو قناة تليجرام. الوظائف دي من Jobicy، وكل واحدة معاها رابط الإعلان على Jobicy. اتأكد من الشروط على الإعلان قبل التقديم.
 
 ## أحدث 12 وظيفة متاحة من مصر
 
-1. **Senior Sales Engineer** — veeamsoftware
-   Remote · عن بُعد · مبيعات
-   https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-senior-sales-engineer-277198
+1. **Product Manager - Administration & Governance** — Supabase
+   Anywhere · عن بُعد · وظائف متنوعة
+   المصدر: Jobicy · https://jobicy.com/jobs/168900-product-manager-administration-governance
 
-2. **Senior Pre-Sales Engineer** — veeamsoftware
-   Remote · عن بُعد · مبيعات
-   https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-senior-pre-sales-engineer-426704
+2. **Software Engineer - AI Tooling Infrastructure** — Supabase
+   Anywhere · عن بُعد · تقنية وبرمجة
+   المصدر: Jobicy · https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure
 
-3. **Sales Admin – Credit & Funding Lead Qualification** — JJT Consulting Group
-   Worldwide · عن بُعد · مبيعات
-   https://himalayas.app/companies/jjt-consulting-group/jobs/sales-admin-credit-funding-lead-qualification?utm_source=api
+3. **Software Engineer - Turso** — Supabase
+   Anywhere · عن بُعد · تقنية وبرمجة
+   المصدر: Jobicy · https://jobicy.com/jobs/168883-software-engineer-turso
 
-4. **Customer Success Manager** — Esko
-   Egypt +147 · عن بُعد · خدمة عملاء
-   https://himalayas.app/companies/esko/jobs/customer-success-manager?utm_source=api
+4. **Head of New Media** — Supabase
+   Anywhere · عن بُعد · مبيعات
+   المصدر: Jobicy · https://jobicy.com/jobs/168872-head-of-new-media
 
-5. **Senior Video Editor, Direct Response Ads** — Eyeball Factory
-   Worldwide · عن بُعد · كتابة وترجمة
-   https://himalayas.app/companies/eyeball-factory/jobs/senior-video-editor-direct-response-ads-772192000?utm_source=api
+5. **Regional BDR Team Manager** — Canonical
+   Anywhere · عن بُعد · مبيعات
+   المصدر: Jobicy · https://jobicy.com/jobs/161694-regional-bdr-team-manager
 
-6. **Remote B2B Sales: Win Cold Email Lead Generation Clients** — Arkscale Ventures
-   Worldwide · عن بُعد · مبيعات
-   https://himalayas.app/companies/arkscale-ventures/jobs/remote-b2b-sales-win-cold-email-lead-generation-clients?utm_source=api
+6. **FinOps Data Engineer** — Supabase
+   Anywhere · عن بُعد · بيانات وذكاء اصطناعي
+   المصدر: Jobicy · https://jobicy.com/jobs/161693-finops-data-engineer
 
-7. **Coach- Worldwide** — LifeHikes
-   Egypt +247 · عن بُعد · تعليم وتدريب
-   https://himalayas.app/companies/lifehikes/jobs/coach-worldwide?utm_source=api
+7. **Partner Sales Manager - IHV Alliances** — Canonical
+   Anywhere · عن بُعد · مبيعات
+   المصدر: Jobicy · https://jobicy.com/jobs/161692-partner-sales-manager-ihv-alliances
 
-8. **Video Data Collector (Insta360 X5 or X6 series)** — micro1
-   Worldwide · عن بُعد · بيانات وذكاء اصطناعي
-   https://himalayas.app/companies/micro1/jobs/video-data-collector-insta360-x5-or-x6-series?utm_source=api
+8. **Product Manager - Auth** — Supabase
+   Anywhere · عن بُعد · وظائف متنوعة
+   المصدر: Jobicy · https://jobicy.com/jobs/161691-product-manager-auth
 
-9. **AI Trainer (Physical Sciences)** — micro1
-   Worldwide · عن بُعد · تعليم وتدريب
-   https://himalayas.app/companies/micro1/jobs/ai-trainer-physical-sciences?utm_source=api
+9. **Partner Sales Director - IHV Alliances** — Canonical
+   Anywhere · عن بُعد · مبيعات
+   المصدر: Jobicy · https://jobicy.com/jobs/161689-partner-sales-director-ihv-alliances
 
-10. **AI Trainer (ML Engineering)** — micro1
-   Worldwide · عن بُعد · تعليم وتدريب
-   https://himalayas.app/companies/micro1/jobs/ai-trainer-ml-engineering?utm_source=api
+10. **Senior Accountant** — Supabase
+   Anywhere · عن بُعد · محاسبة ومالية
+   المصدر: Jobicy · https://jobicy.com/jobs/161688-senior-accountant-10
 
-11. **Microsoft D365 F&O Support Analyst FR/EN** — Concentrix
-   Egypt +5 · عن بُعد · محاسبة ومالية
-   https://himalayas.app/companies/concentrix/jobs/microsoft-d365-f-o-support-analyst-fr-en?utm_source=api
+11. **Senior Engineering Manager, Consumer / New Verticals** — Flex
+   Anywhere · عن بُعد · تقنية وبرمجة
+   المصدر: Jobicy · https://jobicy.com/jobs/161687-senior-engineering-manager-consumer-new-verticals
 
-12. **Senior Risk Strategist, Market Manipulation (Trading Risk)** — Binance
-   Australia,  Hong Kong,  Singapore,  UAE · عن بُعد · محاسبة ومالية
-   https://jobicy.com/jobs/169031-senior-risk-strategist-market-manipulation-trading-risk
+12. **Manager of Enterprise Open Source Sales Team** — Canonical
+   Anywhere · عن بُعد · مبيعات
+   المصدر: Jobicy · https://jobicy.com/jobs/161685-manager-of-enterprise-open-source-sales-team
 
 ---
 
 **نص جاهز للبوست:**
 شغل جديد النهاردة 👇
-• Senior Sales Engineer — veeamsoftware (ريمونت)
-• Senior Pre-Sales Engineer — veeamsoftware (ريمونت)
-• Sales Admin – Credit & Funding Lead Qualification — JJT Consulting Group (ريمونت)
-• Customer Success Manager — Esko (ريمونت)
-• Senior Video Editor, Direct Response Ads — Eyeball Factory (ريمونت)
-• Remote B2B Sales: Win Cold Email Lead Generation Clients — Arkscale Ventures (ريمونت)
+• Product Manager - Administration & Governance — Supabase (ريموت) · Jobicy
+https://jobicy.com/jobs/168900-product-manager-administration-governance
+• Software Engineer - AI Tooling Infrastructure — Supabase (ريموت) · Jobicy
+https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure
+• Software Engineer - Turso — Supabase (ريموت) · Jobicy
+https://jobicy.com/jobs/168883-software-engineer-turso
+• Head of New Media — Supabase (ريموت) · Jobicy
+https://jobicy.com/jobs/168872-head-of-new-media
+• Regional BDR Team Manager — Canonical (ريموت) · Jobicy
+https://jobicy.com/jobs/161694-regional-bdr-team-manager
+• FinOps Data Engineer — Supabase (ريموت) · Jobicy
+https://jobicy.com/jobs/161693-finops-data-engineer
 
 كل الوظائف متاحة من مصر وغيرها على الموقع: https://a7med-s2mir.github.io/devhub-jobs/
