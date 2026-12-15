@@ -2,7 +2,7 @@ name: تحديث الوظائف
 
 on:
   schedule:
-    - cron: '0 */3 * * *'   # كل 3 ساعات
+    - cron: '17 */3 * * *'   # كل 3 ساعات
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,6 +12,10 @@ on:
       - 'job/**'
       - 'sitemap.xml'
       - 'robots.txt'
+      - 'about.html'
+      - 'privacy.html'
+      - 'contact.html'
+      - 'icon-*.png'
 
 permissions:
   contents: write
