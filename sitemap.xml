@@ -4,47 +4,385 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/about.html</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/privacy.html</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/contact.html</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-sales-manager-emea-16v8i7/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ml-engineer-mlops-kubernetes-betrieb-und-ml-modelle-in-produ-1pdphi/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/risk-manager-m-w-d-1oee40/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sap-logistics-consultant-15hfxa/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/marketing-manager-m-w-d-123p8j/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-m-a-campus-ambassador-m-w-d-33id8v/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/services-architect-3-paris-london-1ceccv/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-sales-engineer-paris-1i1557/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-manager-application-performance-monitoring-1wyk2v/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-i-engineering-sensitive-data-scanner-kxce4z/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-research-scientist-datadog-ai-research-11rg5n/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-research-engineer-datadog-ai-research-1ybukr/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-developer-c-linux-m-f-d-lpwv2b/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-business-analyst-1a500e/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-recruiter-i-1mk5uq/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-design-manager-enterprise-1rvwey/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/macro-data-analyst-internship-1am38d/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-all-genders-im-au-endienst-ingolstadt-1xbtza/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-representative-all-genders-quereinstieg-ingolstadt-eagtau/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-representative-all-genders-ingolstadt-1l5vsv/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/team-lead-all-genders-field-sales-saarland-a8czf7/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/people-partner-tech-a9vyd7/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/repr-sentant-e-commercial-e-marseille-1mvv7o/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/comptable-d-penses-collaborateurs-121xjv/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-strategy-operations-16sz8g/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-manager-cabinets-d-expertise-comptables-key-accounts-1iib1x/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/intern-digital-art-director-paris-15rj1s/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-manager-lifecycle-marketing-eu-uk-1qfu8s/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-iit-1t2zz4/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-c-nms-2u5gvw/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-solutions-engineer-channel-french-upkron/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/consultant-senior-consultant-debt-advisory-5r8lbr/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technical-software-project-manager-1iyigq/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technical-programme-manager-agentic-ai-risk-modelling-hkqyiq/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-partnerships-europe-1wyhox/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/data-scientist-1s418x/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/data-partnerships-lead-15entz/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/clinical-annotation-manager-tlsz57/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/general-application-161fmv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/strategic-growth-manager-13w5t5/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/strategic-account-executive-french-speaking-8j9gsd/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-cto-emea-1g3b51/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-forward-deployed-engineer-zkc37x/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-manager-f-m-d-1mq6g9/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-financial-services-1g10gi/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-strategic-accounts-ai-data-solutions-1jv54r/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-solutions-engineer-4hm0dg/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/platform-engineer-1o9pxd/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-senior-1sgk0a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-chief-of-staff-founders-associate-7kpcwq/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/projektmanager-in-kommunikation-ki-m-w-d-130nnd/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-manager-m-f-d-1pvg60/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/cloud-security-engineer-m-w-d-1nqm0h/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/funnel-builder-gofsfw/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/marketing-automation-engineer-1swtlu/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/growth-analytics-associate-1paaz6/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-strategy-associate-1ted8j/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-strategy-analyst-1kq6fg/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-operations-associate-6dc3hk/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-specialist-1yj8o5/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-operations-specialist-17k6u3/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-engineer-1ae5tv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-consultant-qlwit9/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-associate-1lmayo/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-analyst-1p8xu0/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/go-to-market-11re5a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-engineering-growth-yb3156/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-engineer-127w83/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-engineer-growth-jhvjer/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-automation-engineer-4rw1cm/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/agentic-marketing-engineer-d2py9a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/agentic-marketing-associate-viw1bh/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/project-director-18p5yg/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-specialist-m-w-d-ki-agenten-automatisierung-w6su68/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/social-media-creative-executive-40-e7pp55/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technischer-planer-hls-m-w-d-584it2/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-multichannel-commerce-w9gfu4/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-marketplace-1gaip1/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-java-dp563b/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-12hvne/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-ai-engineer-27fn2u/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-manager-intern-connect-1lc5ni/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-ai-engineer-x134ic/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-ai-engineer-freelance-vl344n/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-ai-engineer-1ordap/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-merchant-success-manager-ejlgq8/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-client-engagement-knowledge-legal-research-services-1f9hru/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/solutions-engineer-nkbps/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-1u2ny2/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineering-manager-rl06kg/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-sales-operations-manager-partnerships-mypgvv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-emea-m-f-d-1i3bvk/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/internship-product-designer-intern-stage-de-fin-d-tudes-1og6th/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-npi-engineer-zhfzva/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-data-analyst-cl4jjz/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-development-representative-uk-market-pda016/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-outbound-spanish-speaking-16ocev/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/people-operations-generalist-1kki4n/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/financial-controller-1y0398/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-marketing-director-france-66t6wp/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/deployment-partner-1dmn9q/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/deployment-manager-1htlkq/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-strategic-partner-manager-f-m-d-19zmrx/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-investigator-analyst-1qc593/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/project-production-manager-1vilmg/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-visual-optimization-backend-focused-1fu2y1/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-design-systems-manager-ufzjhx/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-partner-tech-1xfh7h/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-graphql-api-platform-1ysvyq/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/communications-lead-insights-15l3eg/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-manager-business-operations-strategy-go-to-market-cat-zvo17/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/data-science-manager-activity-ranking-iwwvxr/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/production-systems-specialist-rtu9b8/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/pr-lead-emea-13v408/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/platform-engineer-g8ldkm/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/material-planner-buyer-f-m-d-1bax94/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/quantum-sensing-engineer-nv-centers-f-m-d-14h06l/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/data-science-intern-f-m-d-aof4ky/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-technical-success-manager-1sl560/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/cfo-growing-ai-scale-up-11vhfn/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ing-nieur-d-tudes-en-mod-lisation-mol-culaire-f-h-2xn0r/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/quality-assurance-specialist-production-m-f-d-1f4b1a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-devops-global-operations-automation-c0029v/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/solution-architect-m-w-d-databricks-data-ai-platform-hsxtzm/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fachinformatiker-systemintegration-m-w-d-t5jfko/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sps-programmierer-m-w-d-twincat-3-125h8q/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/medical-data-analyst-m-w-d-medizinische-interpretation-von-r-w04w6k/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-engineer-w-m-d-deutschlandweit-remote-oder-hybri-1asvj5/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/social-media-manager-in-gn-5k1arn/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/devops-engineer-m-f-d-1cx6d6/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/devops-engineer-m-w-d-1bzj0s/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/creative-strategist-m-w-d-3jpmjd/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/solutions-manager-emea-lifecycle-professional-services-1gswys/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/praktikum-business-development-m-w-d-1jhu9h/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-office-management-huisvesting-12vvb7/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-product-manager-5drv28/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/graduate-content-producer-organic-social-drn98b/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-manager-decision-product-offer-purchase-confi-133m25/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/support-engineer-supply-and-material-planning-f-m-d-166l5k/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-manager-decision-product-offer-purchase-confi-vekvos/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sap-integration-engineer-cdi-f-m-d-1idke0/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-customs-compliance-permanent-cdi-f-m-d-3-mgflxw/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-sales-executive-hearst-uk-awards-19qu5z/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-global-account-manager-hearst-global-solutions-1irr3z/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-solution-consultant-di62sp/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-solutions-architect-fp-a-51ftgy/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-new-business-director-emea-london-or-switzerland-1numav/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-uicc-euicc-esim-engineer-w4wkhi/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/associate-director-new-business-pr-comms-4uajbk/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/learning-solution-architect-ai-engineering-kv3bxe/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/growth-lead-social-impact-datacamp-classrooms-1xt8cr/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-lifecycle-marketing-1f8hki/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-technical-program-manager-frontend-technologies-1ces4a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-of-data-science-analytics-vinted-pay-11ytxh/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-1rodhn/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/it-working-student-1g6xy3/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-manager-9meoa8/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/content-assistant-part-time-student-191oqj/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/corporate-sales-development-representative-1ke720/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-account-executive-norwegian-speaking-remote-fjw7wp/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/corporate-account-manager-netherlands-d51cqw/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/corporate-account-executive-1j8rpx/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/agency-partnerships-manager-paijcj/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/office-manager-amsterdam-rokin-1un0fd/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-platform-engineer-dqdk36/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/cloud-security-engineer-1fnn77/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-bdr-dach-zhxpre/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/capture-lead-benelux-1o1lzt/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-marketing-manager-intern-vbn63m/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-engineer-ios-swift-1kby1s/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/internship-g2m-m-f-d-1aft89/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-f-m-d-173jf1/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-account-executive-airline-or-airline-catering-europe--1yrcu7/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/systeembeheerder-s4bzx5/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/medior-solution-architect-1m6bh6/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-adviseur-duurzaamheid-en-business-development-infrast-1trynu/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/afstudeerstage-ai-in-de-energietransitie-1xib37/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/afstudeerstage-civiele-techniek-5lvlc/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/afstudeerstage-bouwkunde-bim-1t1614/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-bouwkunde-regio-twente-1oa8lv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-bouwkunde-regio-zwolle-19nqpk/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-bouwkunde-regio-nijmegen-62tvn6/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-bouwkunde-regio-groningen-bxtzs5/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customs-ai-integration-automation-engineer-france-18c3qy/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-perception-m-f-d-w96ly2/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/backup-recovery-engineer-1yyui2/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-pension-fund-accountant-1n2ror/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/working-student-emc-emi-engineering-m-f-d-cnebwz/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/softwareentwickler-m-w-d-1az25l/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/transaction-services-senior-manager-h31mnf/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/transaction-services-fig-senior-1xernf/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/transaction-services-actuariat-senior-3kqony/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/restructuring-senior-kb0py2/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/strategy-senior-1aevn0/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/working-capital-senior-m0cywz/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/strategic-valuation-modeling-senior-kpajcw/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/transaction-services-restructuring-senior-1j7ft0/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/transaction-services-senior-1fa5s3/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/marketing-operations-lead-1pz8wd/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/local-marketing-manager-1jjkoz/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/medior-software-engineer-1534po/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-rke7ra/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/meewerkstage-it-1fyjy6/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/accountmanager-verkiezingssoftware-v-m-x-1tfti6/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-php-react-v-m-x-t01kxj/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-cloud-engineer-v-m-x-1tseml/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-entwickler-m-w-d-php-symfony-react-berlin-hy-qzwaeg/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-enterprise-engagement-manager-f-m-d-1wq234/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fleet-reliability-and-maintenance-working-student-8fdh46/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-embedded-15y8us/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/global-product-director-g22j9r/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-dach-german-speaking-1i5352/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-f-m-d-2gae1d/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/innomaster-softwareentwicklung-berufsbegleitendes-masterstud-ypeya8/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ausbildung-zum-r-fachinformatiker-in-anwendungsentwicklung-i-zohj2h/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-logistics-1q4zdb/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-engineer-azure-cloud-german-speaking-m-w-d-feca89/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-online-growth-marketing-manager-m-w-d-f-r-tax-saas-startu-gvo6rw/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/growth-manager-ai-online-marketing-m-w-d-f-r-tax-saas-startu-1cvn8v/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/social-media-manager-in-v2g3rm/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/dualstudent-in-im-masterstudium-online-marketing-ab-m-rz-apr-g170qu/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/data-center-technician-m-f-d-19wojn/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founder-s-associate-intern-growth-sales-m-w-d-anfx2c/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/working-student-m-w-d-ai-developer-1kmy39/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-software-developer-m-w-d-1ez5z2/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/programmierer-inbetriebnehmer-m-w-d-176zx6/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineering-intern-ai-fullstack-m-w-d-1n8p27/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-engineer-llms-applied-ai-m-w-d-1vzk8x/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-fullstack-ai-m-w-d-1udmo0/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/elektroniker-m-w-d-f-r-schaltplanung-und-produktentwicklung-1ntztn/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/hr-generalist-payroll-specialist-miwid-1eji4a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-data-services-business-owner-energy-sector-3h8a1c/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/social-media-content-producer-m-w-d-15pu2u/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/process-engineer-photonic-packaging-m-f-d-kijyj7/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-8pk6xi/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/associate-principal-incident-responder-1fjp4p/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-online-marketing-manager-1pl3b8/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-netzwerk-spezialist-dlp-infrastruktur-m-w-d-1728y5/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/european-service-manager-1c2p04/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-gu64a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/new-ventures-associate-1i0hhz/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-5e018i/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-backend-engineer-all-genders-berlin-hybrid-hdvo83/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-account-manager-vm59rz/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-account-executive-1swjvr/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-devops-engineer-all-genders-1u1xzv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/devops-engineer-all-genders-1j5gfn/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/integration-hall-coordinator-t3aaah/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/teamleiter-sekund-rtechnik-m-w-d-mittelspannung-1lfvn4/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-designer-cloud-z427hf/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-business-analyst-4yj40q/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-systems-automation-engineer-1t6jtx/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-research-lab-co-founder-head-of-product-1la8im/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-technical-recruiter-qw2bhz/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-technical-programme-associate-ddwaf7/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-programme-manager-1qdfbq/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-m-w-d-legal-tech-dach-15rdrt/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-alps-8nr7fk/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/microsoft-modern-work-architect-m-w-d-1b9ctv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founders-associate-m-w-d-internationale-expansion-19h7x5/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-microsoft-change-manager-m-w-d-13xgtd/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/kosmetiker-in-11buv4/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/techlead-all-genders-1266kj/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-consultant-sap-retail-public-utilities-m-w-d-1gnhl4/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/hr-generalist-in-personalreferent-in-m-w-d-1bzhps/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-iam-f-m-d-1cf98b/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-project-process-manager-hr-operations-m-f-d-19rg3t/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-engineering-internship-2bv0y8/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-engineer-16eyxd/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-software-engineer-energy-billing-ja5084/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-pr-manager-europe-m-w-d-3iudug/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-pr-manager-europe-3iudue/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-payments-100-remote-within-spain-3iudud/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/site-reliability-engineer-f-m-d-3iuduc/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fuse-ai-engineer-people-operations-3iudtp/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-marketing-manager-japan-3iudto/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-payments-100-remote-within-poland-3iudtm/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/project-consultant-f-m-d-3iudtl/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/legal-counsel-german-speaking-3iudtk/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fuse-forward-deployed-engineer-business-optimization-3iudtj/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/procurement-ops-manager-3iudti/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/quality-analyst-3iudth/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-partnerships-europe-3iudsu/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/pre-sales-technical-edi-solutions-engineer-f-m-d-with-german-3iudst/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/associate-general-counsel-b2b-enterprise-3iudss/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-enterprise-account-executive-3iudsp/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/the-mobile-first-company-senior-staff-mobile-engineer-3iudso/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-service-operations-analyst-3iudsn/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/salesforce-administrator-3iudsm/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/medical-information-specialist-team-lead-licensed-3iudsl/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-eu-3iudrx/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-energy-market-analyst-3iudrw/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-director-large-enterprise-3iudrv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-sales-representative-german-speaker-f-m-d-3iudru/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/strategic-account-executive-singapore-advertising-and-entert-3iudrt/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-fullstack-data-analyst-commercial-analytics-3iudrs/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/acquisition-account-executive-3iudrr/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-solutions-engineer-emea-graphaware-3iudrq/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-delivery-lead-gye2zb/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/projekt-bauleiter-m-w-d-80-100-1a9may/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fachspezialist-datenmanagement-bsa-a-3n3lny/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/backend-engineer-80-100-w-m-d-1aoe7d/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-analyst-relations-manager-3iud90/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/legal-counsel-fda-advertising-promotion-3iud8z/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-accountant-3iud8w/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-data-platform-3iud8v/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-analyst-ai-analytics-3iud8u/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/mid-market-regional-sales-director-3iud8t/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/full-time-virtual-physician-salaried-3iud8s/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-brand-partnerships-3iud86/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/mechanical-bim-designer-3iud84/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-account-specialist-3iud83/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/operations-planner-demand-planning-3iud82/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/global-account-executive-3iud81/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-serverless-architect-aws-3iud80/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/brand-partnerships-sr-account-executive-3iud7z/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/clinical-application-specialist-east-3iud7y/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-cto-ai-factory-3iud7x/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-manager-affiliate-operations-3iud7b/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/talent-brand-marketing-events-specialist-3iud7a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-new-initiatives-3iud79/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sox-it-analyst-3iud78/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-channel-marketing-manager-east-3iud77/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-of-general-ledger-3iud76/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-aws-solutions-architect-technical-lead-3iud75/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-of-clinical-product-strategy-md-do-3iud74/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/brand-partnerships-client-account-executive-3iud73/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/associate-client-success-manager-west-remote-with-travel-3iud72/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-ai-factory-3iud6g/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-product-design-3iud6f/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/executive-business-partner-3iud6e/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/research-scientist-intern-3iud6d/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-scientist-agricultural-commodities-1f78iv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-salestraining-e-learning-dpg-media-flwyll/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-corporate-recruiter-h2bd4g/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-consultant-data-strategy-governance-minimaal-1-jaar-e-1bph8c/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-manager-in-b2b-engineering-consulting-80-100-1nd179/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/digital-verification-lead-engineer-3oikxc/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/station-service-specialist-m-f-d-k0y09o/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-product-manager-managed-detection-and-incident-respons-1aq1pv/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/konstrukteur-in-kunststofftechnik-100-19sffw/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/network-engineer-w-m-d-iu7cfr/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-devops-software-engineer-m-w-d-java-sql-oracle-ref-nr-18o7rf/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-frontend-developer-react-sharegate-3iud6b/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-marketing-manager-3iud6a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/1-on-1-math-tutor-for-grades-5-8-remote-in-us-part-time-3iud69/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/litigation-counsel-3iud68/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founder-s-associate-strategy-team-3iud67/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-partner-sales-manager-3iud5l/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/territory-manager-southern-california-3iud5j/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-demand-generation-manager-workleap-3iud5i/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/vp-product-marketing-executive-thought-leadership-3iud5h/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-federal-account-executive-ae-iii-3iud5g/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-southern-california-3iud5f/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/1-on-1-elementary-math-tutor-remote-in-us-part-time-3iud5e/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-commission-analyst-3iud5d/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/finance-analyst-3iud5c/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-grc-analyst-3iud4q/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/territory-manager-north-suwannee-florida-3iud4o/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-application-security-specialist-3iud4n/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-enterprise-ai-account-executive-3iud4m/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-3iud4l/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/regional-sales-manager-3iud4k/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-east-coast-3iud4j/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/1-on-1-amc-tutor-remote-in-us-part-time-3iud4i/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sdr-manager-3iud4h/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-of-performance-marketing-3iud3u/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-government-cloud-3iud3t/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/territory-manager-south-florida-3iud3r/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-success-ecommerce-performance-marketing-3iud3q/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/channel-account-manager-sharegate-3iud3p/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/community-content-specialist-3iud3o/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-account-executive-ii-federal-civilian-agencies-doe-dh-3iud3n/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/projektleiter-elektroengineering-elektrotechnik-m-w-d-80-100-137xjb/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/internal-control-manager-18zu1u/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-success-account-manager-mid-market-3iud3m/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-success-account-manager-digital-german-3iud30/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/azure-data-architect-freelance-3iud2z/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-technical-director-3iud2y/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-clinical-operations-lead-eu-3iud2w/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-site-reliability-engineer-3iud2t/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-people-3iud2s/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/secops-engineer-new-zealand-australia-japan-3iud2r/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-platform-engineer-senior-devops-engineer-apxfo0/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/project-manager-3iud25/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/strategic-account-executive-3iud24/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/cdi-nurse-3iud23/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/psychiatric-mental-health-nurse-practitioner-pmhnp-pennsylva-3iud22/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-director-of-forward-deployed-engineering-3iud21/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-security-engineer-3iud20/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/renewals-manager-3iud1z/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/forward-deployed-engineer-3iud1y/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/income-tax-manager-3iud1w/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/home-auto-insurance-advisor-3iud1a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-serbia-3iud18/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-poland-3iud17/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-greece-3iud16/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-uk-3iud15/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-france-3iud14/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-romania-3iud12/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-cyprus-3iud11/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-portugal-3iucic/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-spain-3iucib/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-1cag3t/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/office-and-culture-associate-13ibt6/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/solutions-engineer-embedded-finance-1cgbem/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/application-scientist-lab-integration-h25xnw/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/gtm-strategy-operations-technical-success-1scwqy/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founder-associate-to-the-ceo-end-of-studies-internship-paris-ul1fr6/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-manager-apps-1cxo4q/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/applied-ai-architect-large-enterprise-112zv3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-manager-french-and-english-speaking-1qt7cm/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-m-w-d-1dirye/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-project-manager-customer-service-1mdf9i/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-account-executive-1eu8od/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-france-b6zpd7/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-backend-engineer-1877yp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/charg-e-de-partenariats-institutionnels-s-nior-paris-119pu1/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/gpu-cluster-architect-3iuci9/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-data-engineer-analytics-3iuci8/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-brand-designer-3iuci6/</loc></url>
@@ -55,48 +393,11 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-content-and-creative-marketing-manager-3iuchf/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/accounting-coordinator-3iuche/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/compensation-business-partner-gtm-3iuchd/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-ai-gtm-engineer-ai-and-applications-1p0xdb/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-systems-engineer-7mmw3a/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/interview-engineer-france-upxhym/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-operations-manager-gmijey/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/saas-account-executive-north-america-175q34/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/interview-engineer-switzerland-1qcr6l/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-4aftmp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-engineer-19yv27/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/marketing-mtpe-linguist-payments-fintech-offers-promotions-g-1q53g0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-uk-18taha/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-remote-france-10nbm0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founding-emea-field-marketing-manager-2xhc3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-social-media-community-management-6x776a/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stagiaire-assistant-product-owner-sant-fr-h-f-1sf7h6/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technicien-de-maintenance-irve-field-engineer-1t02k2/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-product-designer-ai-agents-175q34/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-ibm-business-automation-workflow-baw-developer-3ipf5u/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-ad-monetisation-manager-j9sfj0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-manager-data-engineering-1pci8f/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-technical-complex-claims-manager-7i2w7p/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/back-end-engineer-1hg9k1/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fixed-term-contract-6months-senior-client-advisor-full-time--u1fvyg/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/full-stack-software-engineer-sovereign-ai-platform-5uj3sc/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stagiaire-communication-marketing-6-mois-paris-france-fvdmc5/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/secdevops-engineer-infrastructure-automation-relocation-prov-1rehhv/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-director-uk-remote-1wfqo0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ux-ui-designer-h-f-1qm4dd/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-fullstack-moteur-d-agr-gation-de-statistiques-joueur-h-1r8wl3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-ux-ui-designer-h-f-himb5/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-ml-ai-engineer-team-data-h-f-1y83ao/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-infra-sre-hands-on-h-f-k2148g/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/cdi-head-of-production-photos-e-commerce-h-f-pfkh5z/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/solutions-engineer-emea-d4wujg/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-mid-market-emea-1d3oif/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-enterprise-emea-yveyjz/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-stablecoin-solutions-sjgywj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-3h13iu/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-senior-node-react-cdi-paris-theodo-extend-gy3w6q/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-fullstack-cdi-paris-theodo-extend-zjp3zu/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-benelux-france-5bncia/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-engineer-application-engineering-f-m-d-1cz6mo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/automotive-mcu-chip-architect-1pfks0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/full-stack-developer-1p0c1y/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/forward-deployed-engineer-1s06e2/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/city-manager-nashville-3ipwyo/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/navy-account-executive-public-sector-3ipwyl/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/accountant-i-mexico-remote-3ipwxu/</loc></url>
@@ -164,7 +465,6 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/major-account-executive-remote-germany-3ipvkp/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-applied-data-scientist-fleet-intelligence-3i821p/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-designer-ai-3i821o/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-enterprise-portfolio-management-3i821n/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/anaesthetic-pain-consultant-3ipvlj/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/mid-market-account-executive-3ipvli/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/threat-research-engineer-security-factory-threat-research-3ipvlh/</loc></url>
@@ -205,99 +505,12 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/team-lead-software-engineer-3i6pzn/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-mid-market-3i6pzm/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-assist-representative-3i6pyw/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/devops-engineer-m-w-d-kubernetes-openshift-betrieb-ffentlich-qx93qm/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/devops-engineer-m-w-d-ki-plattform-ffentlicher-sektor-100-re-8eeynu/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-projektsteuerer-in-m-w-d-technische-infrastruktur-ver-pdixfi/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-designer-1gma2s/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-operations-specialist-p-c-claims-f-m-x-oshai4/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/agentic-software-engineer-m-w-d-erneuerbare-energien-1a6xg1/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fr-fr-sales-account-executive-m-w-d-saarbr-cken-franz-sisch-1y3qa2/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-engineer-postgresql-m-w-d-1akdwl/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/internal-agentic-operations-engineer-f-m-d-nctjex/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/data-governance-lead-6ahg2k/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/standortbetreuung-m-nchen-m-w-d-werkstudentenjob-oder-minijo-1941fg/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-system-engineer-voice-mitel-und-audiocodes-m-w-d-yvink8/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-network-engineer-lan-wan-m-w-d-1sb2tk/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-it-security-engineer-m-w-d-1f7ipo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/praktikant-in-m-w-d-vertrieb-partnerakquise-aahub0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-corporate-finance-manager-m-w-d-gxxkmt/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-projektmanager-in-energiel-sungen-quartiere-fwbj4l/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/public-sector-partnerships-us-175q34/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/group-account-director-all-genders-80-100-1k9mwa/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-projekt-und-accountmanagement-m-w-d-im-facility--ok6yl3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-hr-personal-m-w-d-1n76vd/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-in-im-bereich-sales-communications-11idon/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-product-manager-business-analyst-m-w-d-yjwoi/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-manager-applied-ai-m-w-x-w2q1kw/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-consultant-defence-geostrategy-m-w-x-jinc4o/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-media-manager-m-w-d-in-teilzeit-2dmzfq/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-projektleiter-realisierung-batteriespeicher-senior-co-expi7l/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/grafikdesigner-m-w-x-1jwrez/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-m-w-d-sales-healthcare-saas-1hci1v/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-support-dispatcher-m-w-d-software-im-gesundheitswes-1wph76/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-account-executive-m-w-d-14ixmi/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-manager-italy-market-j4r1vy/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-solution-sales-manager-in-m-w-d-microsoft-data-ai-10mpw5/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-accounting-specialist-all-genders-in-berlin-51nupt/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-in-m-w-d-sales-bei-podstars-by-omr-u6quof/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-in-m-w-d-crm-operations-data-automation-d4pgp4/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-projekt-manager-in-m-w-d-branded-podcast-audio-video-v74eo1/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/praktikant-in-m-w-d-brand-marketing-omr-festival-1pu5cn/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/working-student-data-ai-m-f-d-1chvlq/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-manager-medical-science-data-ai-m-w-d-17w5ig/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-verk-ufer-hamburg-rahlstedt-m-w-d-1q4pc1/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-social-media-manager-m-w-d-9chm01/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-finance-m-w-d-17yli2/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-accountant-bilanzbuchhalter-m-w-d-wpk5li/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-b2b-digital-content-marketing-manager-all-genders-car-1a32q8/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founder-s-associate-intern-go-to-market-north-america-y1hjwr/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founder-s-associate-intern-go-to-market-europe-1hl9az/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/r-d-working-student-m-f-d-1msvip/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/social-media-und-communications-praktikant-in-bei-re-form-d--19qayt/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-consultant-policy-research-and-evaluation-education-s-ufyf7n/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-consultant-policy-research-and-evaluation-educatio-qg3nov/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sap-solution-architect-m-f-d-1qrqtg/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-designer-14tftd/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-tech-talent-acquisition-partner-4tsws3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-payroll-specialist-uki-d-f-m-1x4ykt/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-designer-senior-staff-d-f-m-d5zuhr/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/design-engineer-product-senior-staff-d-f-m-1vwh10/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-product-designer-cbdtg8/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/full-stack-engineer-1r26nz/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-data-ai-engineering-m-w-d-tsvtvc/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-power-bi-consultant-m-w-d-dcn3vg/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-it-systemadministrator-m-w-d-it-infrastruktur-transfo-1615y2/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-it-systemadministrator-m-w-d-microsoft-365-it-support-1y94zj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-fullstack-software-engineer-m-w-d-1svqin/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/devops-engineer-m-w-d-1c1qsl/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-account-manager-affiliate-manager-dating-remote-europ-1o2yca/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/d-veloppeur-se-ios-h-f-1jolyz/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technical-product-owner-axon-ai-integration-19u01q/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-theatrical-marketing-europe-35rdjf/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-manager-solutions-engineering-uk-192iyy/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-fire-protection-engineer-1j689a/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-internal-ai-transformation-175q34/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/safety-engineer-backend-leaning-175q34/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/content-marketing-manager-175q33/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-java-engineer-distributed-systems-serverless-elastics-1jpesb/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/consulting-architect-security-emea-public-sector-eligible-1fpo1i/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-account-manager-dbk856/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/talent-investor-venture-studio-l9ntmt/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-and-creator-manager-1h3new/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/invoice-finance-lead-1w7hqj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-designer-1e6ggf/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/m-decin-collaborateur-en-sant-au-travail-h-f-1duc46/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/care-expert-france-nfcln8/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-sales-associate-internship-mv2b75/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-planning-strategy-1ec9ui/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/corporate-paralegal-1det8d/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/security-legal-specialist-customer-care-sfzmha/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/m-decin-g-n-raliste-t-l-consultation-cdi-btbn9l/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/insurance-legal-counsel-1p4c1p/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-m-w-d-3xyvkm/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/alternance-assistant-rh-g-n-raliste-f-h-recrutement-v100ih/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/intescia-ing-nieur-data-s-nior-senior-data-engineer-h-f-cdi-9ioo27/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/intescia-responsable-commercial-account-executive-immobilier-10q9vj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/intescia-responsable-commercial-account-executive-constructi-1af1v1/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/intescia-responsable-commercial-account-executive-tertiaire--blqlee/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-oberhausen-centro-m-w-d-1rcxdh/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/inspecteur-assurance-qualit-a-ronautique-h-f-1bbuhc/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/team-lead-composite-engineer-aerospace-h2qa5b/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/teamleiter-composite-engineering-m-w-d-luft-und-raumfahrt-ycjsis/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/flight-data-monitoring-manager-vul5uu/</loc></url>
@@ -306,69 +519,30 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/quality-assurance-inspector-aerospace-1ectql/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-analyst-public-sector-9r1t72/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/microsoft-cloud-infrastructure-architect-1ga7ny/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-1qzca0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/forward-deployed-engineer-data-m-f-d-tcwcvo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-account-executive-gestion-locative-uadnt9/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-creative-project-manager-1pep5d/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/forward-deployed-engineer-1kwdwl/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/meewerk-stage-marketing-communicatie-1frbeq/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/pr-influencer-marketing-manager-in-film-entertainment-1b3t5j/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-network-engineer-wwm3qj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stellvertretender-niederlassungsleiter-m-w-d-nmu5o6/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/family-support-rbqowo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-growth-lead-u7f5pa/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stage-designer-d-exp-rience-en-open-innovation-f-h-1q8nvl/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/splunk-soar-engineer-ii-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/accounting-specialist-philippines-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-owner-integrations-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/smb-onboarding-coach-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-of-marketing-clinical-data-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technical-support-manager-clinical-research-sites-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/inside-sales-representative-2-own-quota-175q33/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-applied-engineer-intern-ibvd7t/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-customer-success-engineer-customer-accounts-h0khr6/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/corporate-strategy-engagement-lead-and-engagement-director-143c0l/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-software-developer-iam-wwv0oe/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/network-security-engineer-m-w-d-80-100-1fike4/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/backend-engineer-marketing-automation-m-f-x-l2qf4x/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-hr-manager-1m3clz/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-identity-engineer-cloud-and-automation-1s04vr/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-cloud-infrastructure-engineer-identity-and-access-man-on0627/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-growth-pod-new-verticals-retail-1lclzi/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-people-operations-manager-f-m-d-3mvua2/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/control-system-engineer-m-f-d-wymidc/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-customer-emea-1bja3r/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/prozessmanager-in-w-m-d-1pypkb/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-legal-partner-17t0bd/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founding-deployment-strategist-oqn7jm/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founding-engineer-1gzrna/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-manager-1f18q2/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-mechanical-engineer-f-m-d-2bt31v/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-mechanical-engineer-design-simulation-f-m-d-qp8hd7/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/systems-infrastructure-engineer-robotics-m-f-d-1kjoqu/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/test-automation-engineer-m-f-d-s5nhme/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/system-test-engineer-m-f-d-wwrqcm/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-production-support-engineer-m-f-d-7l71k9/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-tool-expert-m-f-d-x61d4j/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-wirtschaftsinformatik-it-m-w-d-20h-woche-8vodm7/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/wirtschaftsinformatiker-in-m-w-d-1lyvfb/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-m-w-d-finance-beratung-unternehmerisch-leistungs-egguvx/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/projektleiter-teamleiter-m-w-d-v9gsm3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-implementatie-consultant-fovh2c/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-ict-system-engineer-vmware-infrastrukturmigration-221-1bdhlj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-expert-process-technology-vohymx/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/strategic-core-account-executive-life-sciences-156i8s/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/stagiaire-e-learning-development-1ccrw8/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/data-engineer-medior-1ykf8b/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/legal-ai-adoption-manager-36krtn/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-ict-architekt-m-w-d-hr-architektur-ai-agentic-ai-ref--x2npn6/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/test-automation-engineer-uipath-tosca-litl3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-net-f-c-graphql-client-reporting-1q87eo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-dlp-engineer-m-w-d-symantec-microsoft-purview-ref-nr--e5k34l/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/expert-network-security-engineer-m-w-d-firewall-ras-ref-nr-4-hco4sv/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/avaloq-parameterisation-reporting-consultant-sw9go9/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/26034-manager-group-product-management-facade-a-1yl4ra/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-medewerker-financi-le-administratie-amsterdam-1igknm/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-adviseur-financi-n-administratie-1lj0qf/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/elektronikentwickler-in-mit-projektleitungserfahrung-159twk/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-netzwerk-spezialist-voip-security-m-w-d-untcxy/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-netzwerk-spezialist-ras-firewall-m-w-d-b233h0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sap-team-lead-m-w-d-yqpat6/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/full-stack-engineer-frontend-leaning-elevenai-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-sales-compensation-consultant-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-midmarket-vast-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-it-program-manager-175q33/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/media-operations-associate-director-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-commercial-ksa-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-supplier-network-11996-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sales-enablement-manager-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/marketing-qa-specialist-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-development-alliances-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-channel-sales-united-kingdom-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-technical-account-manager-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/cro-manager-e-commerce-175q32/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/platform-engineer-175q31/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/cloud-alliance-manager-remote-us-east-coast-3iucfo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-support-engineer-i-3iucfn/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-acquisition-new-york-remote-3iucfm/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/paid-media-lead-native-google-discover-3iucfl/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/alliances-sales-director-gsi-3iucfk/</loc></url>
@@ -377,12 +551,6 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-grafana-infrastructure-canada-remote-3iuceu/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-affiliate-manager-3iucet/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/vp-of-people-3iuces/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-analyst-data-engineer-m-w-d-banking-controlling--422y3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/expert-voip-network-engineer-m-w-d-sip-ms-teams-ref-nr-48571-8d4o9y/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/produktmanager-m-w-d-60-100-da32hj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/wo-afstudeerstage-statistisch-model-voor-de-integratie-van-g-a6mk4i/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/chief-information-security-officer-ciso-cvpea9/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/linux-engineer-cgtf6g/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-manager-ad-tech-3iucep/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/finance-billing-support-specialist-3iuceo/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/niva-software-engineer-3iucen/</loc></url>
@@ -408,21 +576,17 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/global-product-marketing-lead-3iucai/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/general-manager-ukraine-3iucah/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/binance-accelerator-program-social-content-3itw6x/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-financial-crime-investigators-screening-3itw6w/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-scientist-3itw6u/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-credit-analyst-flex-3itw67/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-credit-analyst-credit-decisioning-platform-3itw65/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/backend-java-engineer-1-year-contract-fully-remote-3itw62/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-revenue-forecasting-operations-business-partner-3itw61/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sourcing-analyst-3itw60/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/process-continuous-improvement-partner-3itw5z/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-cloud-software-architect-3itw5c/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/procurement-specialist-3itw5b/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/compliance-oversight-manager-3itw5a/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/human-resources-generalist-3itw57/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-tmf-associate-18-months-3itw56/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/accounts-payable-associate-3itw55/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/complaints-specialist-uk-3itw54/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/hris-manager-3itw53/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/vp-strategic-pursuit-usa-3itw4h/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-marketing-manager-west-3itw4f/</loc></url>
@@ -452,16 +616,14 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founding-director-of-marketing-3itw1n/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/controller-3itw11/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/accounts-receivable-specialist-3itw10/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-warehouse-pentaho-engineer-76085-ampe17/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/mulesoft-integration-developer-y3wpyp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/commercial-director-transformatie-1q4lko/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-teamleider-logistiek-175vdv/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-scientist-python-r-duckdb-retail-banking-60-zyito3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fachperson-ikt-80-100-1oyesn/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-sales-executive-tax-workflow-175q30/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/site-activation-specialist-ii-sponsor-dedicated-pfizer-175q30/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/vp-sales-audit-workflow-175q30/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ontologist-gn-actian-ontology-lab-175q30/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/employee-wellness-specialist-175q30/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-success-account-manager-175q2z/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/event-marketing-associate-3itw0v/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-service-advisor-nights-3itvzx/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-service-advisor-midnights-team-fixed-3itvzb/</loc></url>
+  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-customer-engineer-3itvzz/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-solutions-architect-australia-3itvza/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technical-support-engineer-singapore-3itvz8/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-product-ai-3itvz7/</loc></url>
@@ -499,11 +661,6 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/creative-project-manager-3itvee/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enrollment-outreach-coordinator-175q2z/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/current-openings-175q2z/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/praktikum-im-internationalen-b2b-vertrieb-und-marketing-b7uzg8/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-it-operations-specialist-60-70-1xflx0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/projektleiter-in-inputmanagement-prozessautomatisierung-13m4yr/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/werkstudent-it-operations-1p24v1/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/projektleiter-in-ulc-abl-sung-1a4qaj/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-technical-lead-data-center-deployments-3itvdr/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-enterprise-sales-public-sector-3itvdq/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-of-implementations-high-touch-emea-3itvdp/</loc></url>
@@ -514,7 +671,6 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/data-center-supply-chain-manager-emea-3itvdj/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-enterprise-sales-germany-3itvcw/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/marketing-demand-generation-manager-europe-3itvcv/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-mechatronics-engineer-1akzf9/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-risk-3ipvju/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/forward-deployed-ai-solutions-architect-3ipvjt/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-mission-success-manager-navy-accounts-3ipvjs/</loc></url>
@@ -622,7 +778,6 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/binance-accelerator-program-hr-talent-acquisition-3i6pue/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/binance-accelerator-program-global-affiliate-bd-3i6ptp/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/binance-accelerator-program-affiliate-bd-greater-china-3i6ps2/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/analytics-ai-account-executive-public-sector-sales-3i6prz/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-canvas-core-3i80pd/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-admin-iam-3i80ol/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/strategic-sales-director-australia-3i80ok/</loc></url>
@@ -639,32 +794,9 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/binance-accelerator-program-brand-kol-3i6psu/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/binance-accelerator-program-applied-ai-application-engineer-3i6pss/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-staff-engineer-agent-shield-175q2z/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-cloud-engineer-kubernetes-leoalo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/quantum-hardware-assembly-technician-vsslai/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-net-developer-145fin/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-java-developer-performance-focused-1nu8x9/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/iot-embedded-systems-engineer-6anj46/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/consultant-in-public-sector-k4m62o/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/system-engineer-cloud-network-security-m-w-d-ac4i7n/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/dynamics-365-crm-solution-architect-1jqil8/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sap-s-4hana-solution-architect-logistics-13o1bp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-core-1020bb/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-software-engineer-175q2z/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-backend-engineer-sf-extensibility-and-ecosystem-175q2y/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-cloud-platform-engineer-iops5n/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-associate-materials-a7tmo4/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/analytics-engineer-bw02ec/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/trading-data-software-engineer-x328vd/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/java-software-engineer-1cenqz/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-insurance-broker-partner-manager-m-f-x-1wlyo8/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/productowner-mfu9sr/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/regional-sales-director-commercial-new-york-175q2y/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-devops-dba-ms-sql-server-18tu1o/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-platform-engineer-10dvy5/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-finance-administrator-1e9caj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-solution-architect-f1qx24/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-owner-credit-1y7szj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-android-engineer-1w01d1/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-account-executive-italian-market-torino-3itvcq/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-client-partner-app-dev-apac-3itvcp/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-account-executive-italian-market-napoli-3itvco/</loc></url>
@@ -726,7 +858,6 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/presales-engineer-french-speaker-3itunp/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-sales-engineer-dach-3itun2/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/presales-engineer-3itumz/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/commercial-account-executive-uki-3itumx/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/vp-of-sales-apac-3itum3/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-recruiter-3itum0/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-software-engineer-tools-systems-3itulz/</loc></url>
@@ -746,24 +877,6 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/software-engineer-spark-apac-3itujh/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/brand-designer-3itujg/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/principal-software-engineer-remote-vehicle-assistance-3itujf/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/contract-staff-software-engineer-bug-burndown-firefox-3ituje/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/solutions-consultant-apac-3ituis/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/dutch-speaking-support-specialist-3ituiq/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/account-executive-international-3ituio/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/legal-engineer-product-specialist-3ituim/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/applied-researcher-ecosystem-product-3ituik/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-director-mid-market-sales-1j7ood/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-deal-desk-analyst-dublin-1iodqj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/kubernetes-platform-engineer-your2030-pf6u0c/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/growth-marketing-manager-3i86hs/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-clinical-trial-manager-3ipdl4/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-sales-engineer-sled-3ipdl2/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-client-success-3ipdl0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technical-oversight-post-closing-3ipdkz/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-clinical-scientist-3ipd29/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-sales-west-3ipd28/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/tech-lead-react-python-3ipd18/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/vp-strategic-finance-business-operations-3ipd26/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/regional-bdr-team-manager-3ipd25/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/finops-data-engineer-3ipd24/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/partner-sales-manager-ihv-alliances-3ipd23/</loc></url>
@@ -773,121 +886,9 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-engineering-manager-consumer-new-verticals-3ipd1d/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-of-enterprise-open-source-sales-team-3ipd1b/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-ecosystem-3ipd19/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/federal-it-enterprise-services-administrator-3ipd27/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-success-engineer-3ipd0c/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-mlops-analytics-3ipczp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-experience-enablement-lead-3ipczo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-react-python-3ipczn/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-app-stores-3ipczl/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/commercial-account-executive-mid-market-canada-3ipczk/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-instructor-3ipczh/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/embedded-desktop-linux-systems-engineer-optimisation-3ipczg/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-golang-3ipcyt/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/linux-cryptography-and-security-engineer-3ipd0j/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/junior-ubuntu-software-engineer-3ipd0g/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-success-latam-3ipd0f/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/channel-partner-sales-executive-3ipcxy/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/regional-sales-director-emea-3ipcxu/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-netherlands-3ipcxt/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/forward-deployed-engineer-3ipcxs/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-software-engineer-l4-3ipcxr/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-account-manager-3ipcys/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-development-representative-sled-west-3ipcyp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-devops-engineer-3ipcyo/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-embedded-3ipcyl/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/jd-edwards-data-erp-consultant-3ipcw0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-it-engineer-3ipcve/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/finance-strategy-manager-3ipcui/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/applications-engineering-manager-west-coast-3ipcuh/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-applications-engineer-west-coast-3ipcuf/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/field-intelligence-analyst-remote-uae-3ipcx1/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-belgium-3ipcx0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-qa-engineer-3ipcw9/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-devops-engineer-3ipcw5/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-platform-engineer-3ipcw4/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/clinical-gtm-lead-3ipcbf/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-donor-relations-officer-3ipcbe/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/licensed-clinical-social-worker-3ipcbd/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/associate-director-development-outsourcing-3ipcaq/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-strategic-customer-success-manager-3ipcue/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/dealer-partner-support-specialist-level-1-united-states-3ipcud/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/board-certified-behavior-analyst-bcba-on-the-ground-3ipcuc/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-consultant-3ipcua/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/medical-director-clinical-development-nephrology-3ipcbk/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/security-engineer-3ipcbj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-security-operations-specialist-leapsec-3ipcbh/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/executive-director-clinical-supply-management-3ipcbg/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/drg-inpatient-coding-validator-3ipc9r/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-customer-success-upmarket-3ipc9p/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-backend-engineer-3ipcap/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-ai-engineer-3ipcan/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/client-director-sponsorship-sales-3ipcal/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/assistant-site-manager-events-bristol-3ipcaj/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-of-platform-engineering-gn-data-intelligence-platfo-3ipcai/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-development-director-supply-chain-center-of-excelle-3ipc9v/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-lead-predictive-platform-3ipc9t/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/fhir-implementation-specialist-3ipc9o/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/lead-security-systems-solutions-engineer-3ipc9n/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/head-of-technology-data-partnerships-3ipc8z/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-data-scientist-personalization-predictions-3ipc8y/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/growth-account-executive-3ipc8x/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/founding-member-of-technical-staff-3ipc8t/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technical-customer-success-manager-3ipc83/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/growth-marketing-manager-studio-3ipc74/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/general-manager-communication-media-entertainment-and-techno-3ipc6f/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/technical-oversight-processing-3ipc6e/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/associate-customer-success-manager-3ipc67/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/andromeda-delta-audio-transcription-rater-v2-spanish-spain-3ipc66/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-engineer-developer-enablement-3ipc5k/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/andromeda-delta-audio-transcription-rater-v2-portuguese-braz-3ipc5j/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-integration-delivery-professional-services-3ipc82/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-customer-partner-marketing-3ipc7z/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-software-developer-search-3ipc7x/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/gtm-system-engineer-3ipc4l/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/regional-manager-sales-engineering-key-accounts-east-3ipc4g/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-product-designer-3ipc3t/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/manager-accounts-payable-3ipc3s/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-platform-engineer-infrastructure-3ipc5h/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/staff-backend-engineer-platform-f-m-d-3ipc5g/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/procurement-advisory-services-contract-3ipc4p/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/salesforce-developer-3ipc4n/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/counsel-3i80ji/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/product-marketing-lead-3i80je/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/drafting-career-coach-3i80hp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-of-customer-success-apac-3i7zxx/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/inside-sales-rep-3i7zxu/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/compliance-engineer-3i80m2/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/content-manager-3i80m1/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-2d-animator-3i80m0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-of-digital-marketing-3i80lw/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/marketing-technology-engineer-3i80l3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-ai-cicd-3i80l0/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-development-executive-financial-institutions-emea-3i80ke/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/infrastructure-engineer-3i80ka/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/channel-sales-manager-north-central-italy-3i7zxs/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-development-manager-in-spain-fire-market-3i7zx4/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/ai-success-manager-3i80k5/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/applied-scientist-pro-growth-3i80jc/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-manager-3i80jb/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/affiliate-business-development-manager-northeast-asia-3i80io/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-americas-west-3i80im/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-account-executive-americas-east-3i80ij/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/construction-estimating-career-coach-3i80ht/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-forward-deployed-engineer-ai-agent-uk-3i80hk/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/sr-clinical-research-associate-serbia-3i7zyu/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/customer-support-representative-night-shift-3i7zyp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/consultant-neurologist-remote-ireland-3i7zx3/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-development-manager-singapore-3i69nm/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/business-development-associate-vietnam-3i69ni/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/blockchain-security-expert-intern-ai-track-3i69mt/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/blockchain-security-expert-security-audit-track-3i69mp/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/blockchain-security-expert-chain-security-evaluation-track-3i69mk/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/blockchain-security-expert-anti-defect-track-3i69lv/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/independent-contractor-osha-general-industry-consultant-3hqr4n/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/it-associate-3hocfy/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/frontend-engineer-react-and-aws-3hocfx/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/supply-chain-procurement-career-coach-3i80ig/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/engineering-manager-subscriptions-3i7zyv/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/enterprise-sales-vp-labor-and-trust-3i4v99/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/growth-manager-geo-aeo-3itt0g/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/senior-manager-demand-generation-3itt0f/</loc></url>
@@ -903,5 +904,4 @@
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/international-audio-video-remote-georgian-interpreter-3i686y/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/international-audio-video-remote-burmese-and-karen-interpret-3i6866/</loc></url>
   <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/director-customer-services-175q2c/</loc></url>
-  <url><loc>https://a7med-s2mir.github.io/devhub-jobs/job/telugu-localization-translator-localization-175q1n/</loc></url>
 </urlset>
