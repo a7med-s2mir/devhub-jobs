@@ -4,58 +4,62 @@
 
 ## أحدث 12 وظيفة متاحة من مصر
 
-1. **Senior Engineering Manager** — FirstPrinciples
+1. **Account Director** — Superside
+   Anywhere · عن بُعد · خدمة عملاء
+   المصدر: Jobicy · https://jobicy.com/jobs/151032-account-director
+
+2. **Conceptual Copywriter** — Superside
+   Anywhere · عن بُعد · كتابة وترجمة
+   المصدر: Jobicy · https://jobicy.com/jobs/153612-conceptual-copywriter
+
+3. **Senior Engineering Manager** — FirstPrinciples
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/170195-senior-engineering-manager-4
 
-2. **International Audio/Video Remote Spanish Interpreter** — Language Services Associates
+4. **International Audio/Video Remote Spanish Interpreter** — Language Services Associates
    Anywhere · عن بُعد · كتابة وترجمة
    المصدر: Jobicy · https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter
 
-3. **Atlassian Administrator 1726** — Softgic
+5. **Atlassian Administrator 1726** — Softgic
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/146254-atlassian-administrator-1726
 
-4. **International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter** — Language Services Associates
+6. **International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter** — Language Services Associates
    Anywhere · عن بُعد · كتابة وترجمة
    المصدر: Jobicy · https://jobicy.com/jobs/155762-international-audio-video-remote-toisan-and-mandarin-or-cantonese-interpreter
 
-5. **Enterprise Customer Success Manager** — Canonical
+7. **Enterprise Customer Success Manager** — Canonical
    Anywhere · عن بُعد · خدمة عملاء
    المصدر: Jobicy · https://jobicy.com/jobs/155703-enterprise-customer-success-manager-9
 
-6. **Product Lead - Infrastructure** — Supabase
+8. **Product Lead - Infrastructure** — Supabase
    Anywhere · عن بُعد · وظائف متنوعة
    المصدر: Jobicy · https://jobicy.com/jobs/153453-product-lead-infrastructure
 
-7. **Software Engineer - Auth** — Supabase
+9. **Software Engineer - Auth** — Supabase
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/153449-software-engineer-auth
 
-8. **Mantle Squad - Global** — Windranger Labs
+10. **Mantle Squad - Global** — Windranger Labs
    Anywhere · عن بُعد · مبيعات
    المصدر: Jobicy · https://jobicy.com/jobs/153447-mantle-squad-global
 
-9. **Platform Engineer - Compute** — Supabase
+11. **Platform Engineer - Compute** — Supabase
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/162979-platform-engineer-compute
 
-10. **Site Reliability Engineer** — Supabase
+12. **Site Reliability Engineer** — Supabase
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/155391-site-reliability-engineer-4
-
-11. **Platform Engineer, Managed Postgres** — Supabase
-   Anywhere · عن بُعد · تقنية وبرمجة
-   المصدر: Jobicy · https://jobicy.com/jobs/155389-platform-engineer-managed-postgres
-
-12. **AI Platform Engineer** — Supabase
-   Anywhere · عن بُعد · تقنية وبرمجة
-   المصدر: Jobicy · https://jobicy.com/jobs/155385-ai-platform-engineer
 
 ---
 
 **نص جاهز للبوست:**
 شغل جديد النهاردة 👇
+• Account Director — Superside (ريموت) · Jobicy
+https://jobicy.com/jobs/151032-account-director
+• Conceptual Copywriter — Superside (ريموت) · Jobicy
+https://jobicy.com/jobs/153612-conceptual-copywriter
 • Senior Engineering Manager — FirstPrinciples (ريموت) · Jobicy
 https://jobicy.com/jobs/170195-senior-engineering-manager-4
 • International Audio/Video Remote Spanish Interpreter — Language Services Associates (ريموت) · Jobicy
@@ -64,9 +68,5 @@ https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpre
 https://jobicy.com/jobs/146254-atlassian-administrator-1726
 • International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter — Language Services Associates (ريموت) · Jobicy
 https://jobicy.com/jobs/155762-international-audio-video-remote-toisan-and-mandarin-or-cantonese-interpreter
-• Enterprise Customer Success Manager — Canonical (ريموت) · Jobicy
-https://jobicy.com/jobs/155703-enterprise-customer-success-manager-9
-• Product Lead - Infrastructure — Supabase (ريموت) · Jobicy
-https://jobicy.com/jobs/153453-product-lead-infrastructure
 
 كل الوظائف متاحة من مصر وغيرها على الموقع: https://a7med-s2mir.github.io/devhub-jobs/
