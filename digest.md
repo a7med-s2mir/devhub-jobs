@@ -4,69 +4,69 @@
 
 ## أحدث 12 وظيفة متاحة من مصر
 
-1. **Account Director** — Superside
+1. **Graduate Customer Success Manager** — Canonical
+   Anywhere · عن بُعد · خدمة عملاء
+   المصدر: Jobicy · https://jobicy.com/jobs/153669-graduate-customer-success-manager
+
+2. **Associate Linux Support Engineer** — Canonical
+   Anywhere · عن بُعد · خدمة عملاء
+   المصدر: Jobicy · https://jobicy.com/jobs/151014-associate-linux-support-engineer
+
+3. **Software Engineer - Secure Container Images** — Canonical
+   Anywhere · عن بُعد · تقنية وبرمجة
+   المصدر: Jobicy · https://jobicy.com/jobs/150994-software-engineer-secure-container-images
+
+4. **Finnish Tech Linguistic Tester** — Welo Global
+   Anywhere · عن بُعد · تقنية وبرمجة
+   المصدر: Jobicy · https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester
+
+5. **Alliances & Channels Leader** — Canonical
+   Anywhere · عن بُعد · مبيعات
+   المصدر: Jobicy · https://jobicy.com/jobs/151015-alliances-channels-leader-2
+
+6. **Distributed Systems Testing Software Engineer, Python / Go** — Canonical
+   Anywhere · عن بُعد · تقنية وبرمجة
+   المصدر: Jobicy · https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go
+
+7. **Account Director** — Superside
    Anywhere · عن بُعد · خدمة عملاء
    المصدر: Jobicy · https://jobicy.com/jobs/151032-account-director
 
-2. **Conceptual Copywriter** — Superside
+8. **Conceptual Copywriter** — Superside
    Anywhere · عن بُعد · كتابة وترجمة
    المصدر: Jobicy · https://jobicy.com/jobs/153612-conceptual-copywriter
 
-3. **Senior Engineering Manager** — FirstPrinciples
+9. **Senior Engineering Manager** — FirstPrinciples
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/170195-senior-engineering-manager-4
 
-4. **International Audio/Video Remote Spanish Interpreter** — Language Services Associates
+10. **International Audio/Video Remote Spanish Interpreter** — Language Services Associates
    Anywhere · عن بُعد · كتابة وترجمة
    المصدر: Jobicy · https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter
 
-5. **Atlassian Administrator 1726** — Softgic
+11. **Atlassian Administrator 1726** — Softgic
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/146254-atlassian-administrator-1726
 
-6. **International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter** — Language Services Associates
+12. **International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter** — Language Services Associates
    Anywhere · عن بُعد · كتابة وترجمة
    المصدر: Jobicy · https://jobicy.com/jobs/155762-international-audio-video-remote-toisan-and-mandarin-or-cantonese-interpreter
-
-7. **Enterprise Customer Success Manager** — Canonical
-   Anywhere · عن بُعد · خدمة عملاء
-   المصدر: Jobicy · https://jobicy.com/jobs/155703-enterprise-customer-success-manager-9
-
-8. **Product Lead - Infrastructure** — Supabase
-   Anywhere · عن بُعد · وظائف متنوعة
-   المصدر: Jobicy · https://jobicy.com/jobs/153453-product-lead-infrastructure
-
-9. **Software Engineer - Auth** — Supabase
-   Anywhere · عن بُعد · تقنية وبرمجة
-   المصدر: Jobicy · https://jobicy.com/jobs/153449-software-engineer-auth
-
-10. **Mantle Squad - Global** — Windranger Labs
-   Anywhere · عن بُعد · مبيعات
-   المصدر: Jobicy · https://jobicy.com/jobs/153447-mantle-squad-global
-
-11. **Platform Engineer - Compute** — Supabase
-   Anywhere · عن بُعد · تقنية وبرمجة
-   المصدر: Jobicy · https://jobicy.com/jobs/162979-platform-engineer-compute
-
-12. **Site Reliability Engineer** — Supabase
-   Anywhere · عن بُعد · تقنية وبرمجة
-   المصدر: Jobicy · https://jobicy.com/jobs/155391-site-reliability-engineer-4
 
 ---
 
 **نص جاهز للبوست:**
 شغل جديد النهاردة 👇
-• Account Director — Superside (ريموت) · Jobicy
-https://jobicy.com/jobs/151032-account-director
-• Conceptual Copywriter — Superside (ريموت) · Jobicy
-https://jobicy.com/jobs/153612-conceptual-copywriter
-• Senior Engineering Manager — FirstPrinciples (ريموت) · Jobicy
-https://jobicy.com/jobs/170195-senior-engineering-manager-4
-• International Audio/Video Remote Spanish Interpreter — Language Services Associates (ريموت) · Jobicy
-https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter
-• Atlassian Administrator 1726 — Softgic (ريموت) · Jobicy
-https://jobicy.com/jobs/146254-atlassian-administrator-1726
-• International Audio/Video Remote Toisan and Mandarin or Cantonese Interpreter — Language Services Associates (ريموت) · Jobicy
-https://jobicy.com/jobs/155762-international-audio-video-remote-toisan-and-mandarin-or-cantonese-interpreter
+• Graduate Customer Success Manager — Canonical (ريموت) · Jobicy
+https://jobicy.com/jobs/153669-graduate-customer-success-manager
+• Associate Linux Support Engineer — Canonical (ريموت) · Jobicy
+https://jobicy.com/jobs/151014-associate-linux-support-engineer
+• Software Engineer - Secure Container Images — Canonical (ريموت) · Jobicy
+https://jobicy.com/jobs/150994-software-engineer-secure-container-images
+• Finnish Tech Linguistic Tester — Welo Global (ريموت) · Jobicy
+https://jobicy.com/jobs/146757-finnish-tech-linguistic-tester
+• Alliances & Channels Leader — Canonical (ريموت) · Jobicy
+https://jobicy.com/jobs/151015-alliances-channels-leader-2
+• Distributed Systems Testing Software Engineer, Python / Go — Canonical (ريموت) · Jobicy
+https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go
 
 كل الوظائف متاحة من مصر وغيرها على الموقع: https://a7med-s2mir.github.io/devhub-jobs/
