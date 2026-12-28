@@ -1,8 +1,8 @@
-# ملخّص وظائف DevHub — 27 ديسمبر 2026
+# ملخّص وظائف DevHub — 28 ديسمبر 2026
 
 > جاهز للنشر على صفحة فيسبوك أو قناة تليجرام. الوظائف دي من Jobicy، وكل واحدة معاها رابط الإعلان على Jobicy. اتأكد من الشروط على الإعلان قبل التقديم.
 
-## أحدث 12 وظيفة متاحة من مصر
+## أحدث 10 وظيفة متاحة من مصر
 
 1. **Cloud Engineering Manager** — Canonical
    Anywhere · عن بُعد · تقنية وبرمجة
@@ -43,14 +43,6 @@
 10. **Distributed Systems Testing Software Engineer, Python / Go** — Canonical
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go
-
-11. **Account Director** — Superside
-   Anywhere · عن بُعد · خدمة عملاء
-   المصدر: Jobicy · https://jobicy.com/jobs/151032-account-director
-
-12. **Conceptual Copywriter** — Superside
-   Anywhere · عن بُعد · كتابة وترجمة
-   المصدر: Jobicy · https://jobicy.com/jobs/153612-conceptual-copywriter
 
 ---
 
