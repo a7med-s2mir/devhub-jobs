@@ -2,7 +2,7 @@
 
 > جاهز للنشر على صفحة فيسبوك أو قناة تليجرام. الوظائف دي من Jobicy، وكل واحدة معاها رابط الإعلان على Jobicy. اتأكد من الشروط على الإعلان قبل التقديم.
 
-## أحدث 6 وظيفة متاحة من مصر
+## أحدث 5 وظيفة متاحة من مصر
 
 1. **HR Business Partner** — KnowBe4, Inc.
    Anywhere · عن بُعد · موارد بشرية
@@ -24,10 +24,6 @@
    Anywhere · عن بُعد · تقنية وبرمجة
    المصدر: Jobicy · https://jobicy.com/jobs/171838-alliances-field-engineer-2
 
-6. **Business Development Representative** — Canonical
-   Anywhere · عن بُعد · مبيعات
-   المصدر: Jobicy · https://jobicy.com/jobs/171502-business-development-representative-32
-
 ---
 
 **نص جاهز للبوست:**
@@ -42,7 +38,5 @@ https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering
 https://jobicy.com/jobs/171844-cloud-engineering-manager-2
 • Alliances Field Engineer — Canonical (ريموت) · Jobicy
 https://jobicy.com/jobs/171838-alliances-field-engineer-2
-• Business Development Representative — Canonical (ريموت) · Jobicy
-https://jobicy.com/jobs/171502-business-development-representative-32
 
 كل الوظائف متاحة من مصر وغيرها على الموقع: https://a7med-s2mir.github.io/devhub-jobs/
